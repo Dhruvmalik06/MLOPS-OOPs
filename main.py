@@ -19,3 +19,7 @@
 
 # user = chatbook
 # user.message_friend()
+
+
+# so you know that the id of object of any class is similar to the id of self because that actually imagines as the argument passed in the obj either as self or any kind of argument no matter what those both are same 
+
