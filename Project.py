@@ -13,9 +13,6 @@ class chatbook:
         self.messages = []
 
 
-
-
-
 # creating the getter method for the static method
     @staticmethod
     def get_id():
@@ -25,8 +22,6 @@ class chatbook:
     @staticmethod
     def set_id(val):
         chatbook.__user_id = val
-
-
 
 
     def get_name(self):
