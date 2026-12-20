@@ -1,5 +1,5 @@
 class chatbook:
-    
+    # this is the static method we are doing as the normal attrivute cant access them directly due the hidding reasons so we are creating the static method for it
     __user_id = 0 #this can only be accessed through class, cant be accessed directly as the variable 
     
     def __init__(self):
@@ -11,6 +11,23 @@ class chatbook:
         self.logged = False
         self.posts = []
         self.messages = []
+
+
+
+
+
+# creating the getter method for the static method
+    @staticmethod
+    def get_id():
+        return chatbook.__user_id
+    
+    
+    @staticmethod
+    def set_id(val):
+        chatbook.__user_id = val
+
+
+
 
     def get_name(self):
         return self.__name
