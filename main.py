@@ -19,7 +19,30 @@
 
 # user = chatbook
 # user.message_friend()
-
+# print(user._chatbook__name)
+# so that used self.__name is used by the proper hidding oif the main or important info , which is being writtenin the format of like this user._classname__attribute
 
 # so you know that the id of object of any class is similar to the id of self because that actually imagines as the argument passed in the obj either as self or any kind of argument no matter what those both are same 
 
+# in this hidding the important and usefull information the getter and setter is being used to set and get the important information in the classs 
+
+
+
+# from Project import chatbook
+
+# user = chatbook()
+# print(user.get_name())
+# user.set_name("Dhruv")
+# print(user.get_name())
+
+
+from Project import chatbook
+
+user1 = chatbook()
+print(user1.id)
+
+user2 = chatbook()
+print(user2.id)
+
+user3 = chatbook()
+print(user3.id)

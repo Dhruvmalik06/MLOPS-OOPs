@@ -1,10 +1,25 @@
 class chatbook:
+    
+    __user_id = 0 #this can only be accessed through class, cant be accessed directly as the variable 
+    
     def __init__(self):
+        
+        self.id = chatbook.__user_id #so as the variable we have accedded the id through this syuntax
+        chatbook.__user_id += 1 # this we have incremented due to the reason of print
         self.username = ""
         self.password = ""
         self.logged = False
         self.posts = []
         self.messages = []
+
+    def get_name(self):
+        return self.__name
+    
+    
+    def set_name(self, value):
+        self.__name = value
+
+
 
     def menu(self):
         while True:
