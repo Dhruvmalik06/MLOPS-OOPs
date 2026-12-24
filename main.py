@@ -64,3 +64,22 @@
 # print(user3.id)
 
 
+# learning the inheritence through the lecture using the class
+
+# class Animal:
+#     def __init__(self, name):
+#         self.name = name
+        
+#     def speak(self):
+#         print(f"{self.name} speaks so loud out")  
+        
+        
+# class Dog(Animal):
+#     def speak(self):
+#         print(f"{self.name} barks")    
+        
+# a = Animal("Lion")
+# a.speak()         
+
+# b = Dog("JOJO")
+# b.speak()
